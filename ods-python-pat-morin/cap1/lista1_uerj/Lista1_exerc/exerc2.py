@@ -1,4 +1,5 @@
-from EstruturasSimplificadas import * 
+from EstruturasSimplificadas import *
+
 
 def exerc2(nome_arq = 'in2.txt'):
     try: 
@@ -14,7 +15,7 @@ def exerc2(nome_arq = 'in2.txt'):
                 break
             while deque.size() > 0:
                 print(deque.remove_last())
-    except IOError:
+    except OSError:
         print("Erro ao abrir arquivo de entrada.")
         return
     arq_in.close()

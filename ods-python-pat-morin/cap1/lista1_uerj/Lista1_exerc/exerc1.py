@@ -1,11 +1,12 @@
 from EstruturasSimplificadas import *
 
+
 def exerc1(nome_arq = 'in1.txt'):
 
     pilha = Pilha()
     try: 
         arq_in = open(nome_arq, "r", encoding="utf-8")
-    except IOError:
+    except OSError:
         print("Erro ao abrir arquivo de entrada.")
         return
     for linha in arq_in:

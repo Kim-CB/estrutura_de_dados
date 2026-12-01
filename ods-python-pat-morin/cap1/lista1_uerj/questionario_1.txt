@@ -1,6 +1,7 @@
 1.Explique brevemente por que estruturas de dados eficientes são cruciais na ciência da computação, fornecendo um exemplo prático do cotidiano.
 
-R:
+R: Com o passar do tempo os caputadores estão cada vez mais rápidos e com mais poder de processamento, de forma similar temos cada vez mais informações em nossos aparelhos
+e 
 
 2.Qual a diferença fundamental entre a interface e a implementação de um Tipo Abstrato de Dados (TAD)? Por que essa separação é importante?
 
