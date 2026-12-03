@@ -1,0 +1,27 @@
+Exercicio 1:
+Faça um programa em Python que:
+a) Crie uma lista L;
+b) Exibe o seguinte menu de opções:
+                EDITOR DE LISTAS
+            1 - EXIBIR LISTA
+            2 - INSERIR
+            3 - REMOVER
+            4 - EXIBIR ELEMENTO
+            5 - EXIBIR POSIÇÃO
+            6 - ESVAZIAR
+
+            ESC - SAIR 
+            DIGITE SUA OPÇÃO
+
+c) Leia a opção do usuário;
+d) Execute a opção escolhida pelo usuário;
+e) Implemente a estrutura de dados LISTA em uma classe chamada ListaSequencial (com implementação sequencial e usando o inteiro como tipo base),
+contendo apenas as operações básicas de listas (citadas anteriormente);
+
+Exercicio 2:
+Implementar as funções:
+- insere_inicio(valor) O(n)
+- insere_fim(valor) O(1)
+- remove_inicio() O(n)
+- remove_fim() O(1)
+- resize()

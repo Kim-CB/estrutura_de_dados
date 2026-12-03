@@ -37,7 +37,7 @@ class ListaSequencial:
         if self.cheia():
             raise Exception("Lista cheia")  # noqa: TRY002
         if pos<0 or pos>=self.n+1:
-            raise IndexError("Posição inválida")
+            raise IndexError("Posição inválida",pos)
 
         # deslocar elementos à direita
         for i in range(self.n, pos, -1):
@@ -53,7 +53,7 @@ class ListaSequencial:
         if self.vazia():
             raise IndexError("Lista Vazia")
         if pos < 0 or pos > self.n:
-            raise IndexError("Posição inválida")
+            raise IndexError("Posição inválida", pos)
 
         valor = self.v[pos]
         # deslocar elementos a esquerda

@@ -1,40 +1,45 @@
 1.Explique brevemente por que estruturas de dados eficientes são cruciais na ciência da computação, fornecendo um exemplo prático do cotidiano.
 
-R: Com o passar do tempo os caputadores estão cada vez mais rápidos e com mais poder de processamento, de forma similar temos cada vez mais informações em nossos aparelhos
-e 
+R: Pois as implementações obvias de estruturas não dimensionam bem quando o numéro de itens na estrutura é muito grande, um exemplo cotidiano é a rede de serviços
+de emergência que procura seu numéro de telefone em uma estrutura de dados que mapeia números de telefone para endereços para que carros de polícia, ambulâncias ou bombeiros sejam mandados ao local.
 
 2.Qual a diferença fundamental entre a interface e a implementação de um Tipo Abstrato de Dados (TAD)? Por que essa separação é importante?
 
-R:
+R:Interface descreve o que uma estrutura de dados faz, enquanto uma implementação descreve como a estrutura o faz, essa separação é importante pois pode haver muitas implementações de uma única interface.
 
 3.Descreva a política FIFO (First-In, First-Out) e forneça um exemplo de uma estrutura de dados que a utiliza.
 
-R:
+R: FIFO é a política onde se remove os itens na mesma ordem que são adicionados, um Lista é uma estrutura de dados que utiliza esse política.
 
 4.Explique a diferença entre as operações add(x) e remove() em uma fila FIFO e em uma pilha (Stack). Quais termos são preferíveis para a pilha?
 
-R:
+R: O add(x) em uma FIFO adiciona os dadas na "cabeça" da lista e o remove() retira o elemento na calda da fila, já a pilha adiciona e remove o elemento na calda da lista.
 
 5.Quais são as cinco operações básicas definidas para a interface Lista?
 
-R:
+R: size(), get(i), set(i,x), add(i,x) e remove(i).
 
 6.Qual a principal distinção entre as interfaces USet (Unordered Set) e SSet (Sorted Set), especialmente em relação à operação find(x)?
 
-R:
+R: A interface USet representa um conjunto não ordenado de elementos únicos, onde SSet representa um conjunto ordenado de elementos sem essa restrição de serem únicos.
+O find(x) difere de forma fundamental, onde o USet retorna apenas a igualdade exata e o SSet utiliza a ordenação para retornar o sucessor imediato caso x não esteja no conjunto.
 
 7.O que representa a notação Big-O em análise de algoritmos? Forneça um exemplo de como ela simplifica a descrição da complexidade.
 
-R:
+R: Tempos de execução variam muito de acordo com o computador, script ou linguagem utilizados para o problema, então Big-O nos permite raciocinar a um nível muito mais alto, tornando possível analisar funções mais complicadas.
+Alguns exemplos de simplificação são: 5n.log(n)+8n-200 = O(n log(n)), outro exemplo é: T(n) = a +b(n + 1) + cn + dn + en => T(n) = O(n) onde neste caso a,b,c,d,e são constantes que dependem da máquina que está executando o código
+e representam o tempo para executar atribuições, comparações, operações de incremento e cálculos de deslocamento no array e é uma expressão que representa o tempo de execução de duas linhas de código. Usando Big-O permite uma analise e comparação mais rápida de algoritmos.
 
 8.Explique o conceito de tempo de execução amortizado. Como ele difere do tempo de execução do pior caso?
 
-R:
+R: A análise amortizada examina como um algoritmo irá se comportar na prática ou na média, então um tempo de execução amortizado se refere a uma operação que não passa da media de tempo de execução daquela operação ela é no maxímo aquele tempo definido.
+A principal diferença está na forma como o custo é medido, o tempo de pior caso analisa isoladamente uma operação, enquanto o tempo amortizado gera uma média ao longo da sequência de operações.
 
 9.No modelo de computação palavra-RAM, quais tipos de operações são geralmente consideradas de custo constante?
 
-R:
+R: Operações aritméticas(+, -, *, /, mod) , comparações (<, >, =, =<, =>) e operações booleanas(and, or).
 
 10.Por que a suposição de que o tamanho da palavra w >= log n é razoável no modelo palavra-RAM ao analisar estruturas de dados que armazenam n elementos?
 
-R:
+R: É uma suposição razoável, uma vez que caso contrário uma palavra não é mesmo grande o suficiente para contar o número de elementos armazenados na estrutura de dados.
+O espaço é medido em palavras, de modo que quando falamos sobre a quantidade de espaço usado por uma estrutura de dados, estamos nos referindo ao número de palavras de mémoria usada pela estrutura.
