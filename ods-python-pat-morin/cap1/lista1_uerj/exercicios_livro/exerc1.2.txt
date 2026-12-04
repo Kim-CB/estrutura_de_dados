@@ -1,0 +1,38 @@
+"""Exercício 1.2 - Livro: Estrutura de Dados com Python - Pat Morin
+Uma palavra Dyck é uma sequência de +1s e -1s com propriedade de que soma de qualquer prefixo da sequência nunca é negativa.
+Por exemplo, +1, -1, +1, -1 é uma palavra Dyck, mas +1, -1, -1, +1 não é uma palavra Dyck pois o prefixo +1-1-1 < 0. 
+Descreva qualquer relação entre palavras Dyck e as operações da interface Stack, push(x) e pop()."""
+
+Resposta: 
+Primeiro vamos definir formalmente o que é uma palavra Dyck.
+--> É uma sequência de +1's e -1's com a propriedade de que a soma de qualquer prefixo da sequência nunca seja negativo.
+obs: Em qualquer ponta sequencial, o número de +1's até então deve ser >= que o número de -1's
+
+--> Agora vamos ver como funcionam operações em uma Pilha:
+push(x): Insere o elemento x no topo da fila
+pop(): Remove e reforma o elemento no topo da pilha.(Assume que a pilha não está vazia)
+- Uma pilha que segue a ordem LIFO (Last in First Out), ou seja, o ultimo elemento inserido é o primeiro a ser removido
+
+--> Modelando operações de pilha com +1 e -1
+push(x): Podemos representar esta operação por +1 
+pop(): Podemos representar esta operação por -1
+
+1.push(a) --> +1
+2.push(b) --> +1
+3.pop() --> -1
+4.push(c) --> +1
+5.pop() --> -1 (remove c)
+6.pop() --> -1 (remove a)
+
+Sequência corresponde: +1, +1, -1, +1, -1, -1
+
+--> Relação
+- Uma sequência válida de operações push e pop: Para que uma sequência de push e pop seja válida, nunca podemos chamar pop() quando a pilha está vazia.
+Isso significa que, em qualquer ponto da sequência, o número de push's até então deve ser >= o número de pop's.
+
+- Uma palavra Dyck exige que, para qualquer prefixo da sequência, a soma seja >= 0. Isso é significa que, em qualquer ponto da sequência, o número de push's até
+então deve ser >= o número de pop's.
+
+Um palavra Dyck: exige que, para qualquer prefixo da sequência, a soma seja >= 0. Isso é equivalente as condições das operações da Pilha.
+
+Conclusão: Uma sequência de push e pop é válida (nunca tente fazer pop em uma pilha vazia) se e somente se a sequência correspondente de +1's e -1's é uma palavra Dyck.
